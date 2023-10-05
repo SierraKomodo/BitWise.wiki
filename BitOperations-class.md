@@ -49,4 +49,4 @@ BitOperations
 
 | Version        | Description                       |
 |----------------|-----------------------------------|
-| [ Unreleased ] | `BitOperations::Class` introduced |
+| [v1.0.0](https://github.com/SierraKomodo/BitWise/releases/tag/v1.0.0) | `BitOperations::Class` introduced |
